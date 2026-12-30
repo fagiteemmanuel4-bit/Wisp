@@ -27,3 +27,8 @@ html.dark :is(.empty,.hint) a { color:#0f0f12!important; background:#f4f4f7!impo
 .home .hdr .banner a b,
 .home .hdr .banner a span { color:#fff; text-shadow:0 2px 8px #000b; }
 .home .hdr .banner a:focus-visible { outline:3px solid #0a84ff; outline-offset:-4px; }
+
+.home .hdr .banner a u { display:inline-block;align-self:flex-start;margin-top:8px;padding:7px 13px;border-radius:20px;background:#fff;color:#111!important;font-size:12px;font-weight:800;text-decoration:none;text-shadow:none; }
+.home .hdr .banner a { display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:5px; }
+.home .hdr .banner a em { margin-bottom:auto; }
+.home .hdr .banner a b { max-width:92%; }
