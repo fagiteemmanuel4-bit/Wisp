@@ -1,0 +1,29 @@
+/* Theme contrast repairs — keep existing layout and visual language. */
+html.dark .deck small,
+html.dark .tile span,
+html.dark .home .banner em,
+html.dark .home .banner b,
+html.dark .home .banner span { color:#f5f5f7!important; }
+html.dark .deck small,
+html.dark .tile span { background-color:#1b1b20!important; }
+html.dark .home .hdr .banner a { color:#fff!important; }
+html.dark .home .hdr .banner a em { background:#0f0f12d9!important; color:#fff!important; }
+html.dark .home .hdr .banner a b,
+html.dark .home .hdr .banner a span { color:#fff!important; text-shadow:0 2px 8px #000b; }
+html.dark .home .hdr .me h1 { color:#f5f5f7!important; }
+html.dark .home #app .pills button { color:#f2f2f4; }
+html.dark .home #app .pills button.on { color:#0f0f12!important; }
+html.dark input::placeholder,
+html.dark textarea::placeholder { color:#a1a1aa!important; opacity:1; }
+html.dark select,html.dark option { background:#1b1b20;color:#f2f2f4; }
+html:not(.dark) input::placeholder,
+html:not(.dark) textarea::placeholder { color:#65656b; opacity:1; }
+html.dark :is(.empty,.hint,.meta22,.row2 small,.pickrow small,.pay>small) { color:#b4b4bb; }
+html.dark :is(.empty,.hint) a { color:#0f0f12!important; background:#f4f4f7!important; }
+/* Advert cards stay legible regardless of the page theme. */
+.home .hdr .banner a,
+.home .hdr .banner a:visited { color:#fff; background-color:#222; }
+.home .hdr .banner a em { color:#fff; background:#0009; }
+.home .hdr .banner a b,
+.home .hdr .banner a span { color:#fff; text-shadow:0 2px 8px #000b; }
+.home .hdr .banner a:focus-visible { outline:3px solid #0a84ff; outline-offset:-4px; }
