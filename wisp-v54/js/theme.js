@@ -1,6 +1,8 @@
 (()=>{const h=document.documentElement,q=matchMedia('(prefers-color-scheme:dark)');
 window.theme={dark:()=>(localStorage.getItem('theme')||(q.matches?'dark':'light'))=='dark',set:d=>{localStorage.setItem('theme',d?'dark':'light');paint()}};
 const paint=()=>{const d=theme.dark();h.classList.toggle('dark',d);let m=document.querySelector('meta[name=theme-color]');if(!m){m=document.createElement('meta');m.name='theme-color';document.head.append(m)}m.content=d?'#0f0f12':'#ffffff'};paint();addEventListener('pageshow',paint);
+/* every page gets the contrast fixes, loaded after all other stylesheets */
+addEventListener('DOMContentLoaded',()=>{const f='css/theme-contrast-fixes.css';document.body.append(document.querySelector(`link[href="${f}"]`)||Object.assign(document.createElement('link'),{rel:'stylesheet',href:f}))});
 if('serviceWorker'in navigator&&location.protocol!='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});})();
 
 /* guests (no account, or signed out) may only browse and view listings. TODO backend: enforce the same on the server. */
