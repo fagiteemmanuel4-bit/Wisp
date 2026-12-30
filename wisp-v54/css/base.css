@@ -17,3 +17,34 @@ button,.btn{cursor:pointer;display:flex;align-items:center;justify-content:cente
 svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 :root{--acc:#000;--on:#fff}html.dark{--acc:#fff;--on:#000}body{background:#fff}html.dark body{background:#000}h1,h2,h3{font-family:Manrope,system-ui,sans-serif;font-weight:700}
+
+
+/* Wisp universal frosted-glass controls + clean white canvas (light theme). */
+html:not(.dark) body,
+html:not(.dark) #app,
+html:not(.dark) #g,
+html:not(.dark) .finder,
+html:not(.dark) #app:has(.grid),
+html:not(.dark) #app:has(.grid) .pills {
+  background-color:#fff!important;
+  background-image:none!important;
+}
+html:not(.dark) body { color:#0a0a0a; }
+html:not(.dark) :is(button,.btn,[role="button"],input[type="button"],input[type="submit"],input[type="reset"],a.btn) {
+  background:linear-gradient(180deg,#ffffffed 0%,#ffffffb8 52%,#f5f5f7d9 100%)!important;
+  color:#111!important;
+  border:1px solid #ffffffd9!important;
+  backdrop-filter:blur(18px) saturate(1.15)!important;
+  -webkit-backdrop-filter:blur(18px) saturate(1.15)!important;
+  box-shadow:inset 0 1px 1px #fff,0 0 0 1px #00000012,0 6px 16px #00000012!important;
+}
+html.dark :is(button,.btn,[role="button"],input[type="button"],input[type="submit"],input[type="reset"],a.btn) {
+  background:linear-gradient(180deg,#ffffff1f 0%,#ffffff0c 55%,#00000012 100%)!important;
+  color:#f2f2f4!important;
+  border:1px solid #ffffff2b!important;
+  backdrop-filter:blur(18px) saturate(1.1)!important;
+  -webkit-backdrop-filter:blur(18px) saturate(1.1)!important;
+  box-shadow:inset 0 1px 1px #ffffff1c,0 0 0 1px #ffffff08,0 6px 16px #00000030!important;
+}
+html:not(.dark) :is(button,.btn,[role="button"],input[type="button"],input[type="submit"],input[type="reset"],a.btn):active,
+html.dark :is(button,.btn,[role="button"],input[type="button"],input[type="submit"],input[type="reset"],a.btn):active { transform:scale(.97); }
