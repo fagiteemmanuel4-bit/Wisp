@@ -1,0 +1,34 @@
+/* Glass system: frosted = panels, blur = buttons and fields, clear = controls over photos */
+:root{--ink:#17202a;--frost:#ffffff8c;--soft:#ffffff66;--edge:#ffffffd9;--lift:inset 0 1px 0 #fff,0 0 0 1px #17202a12,0 8px 24px #4a2c1a1f;--tint:linear-gradient(135deg,#e8793a,#c94f6d)}
+html:not(.dark) body{background:#f3e6da}
+html:not(.dark) #app{color:var(--ink);background:radial-gradient(60% 35% at 0 8%,#ffb27a99,transparent),radial-gradient(70% 40% at 100% 32%,#5fc4b880,transparent),radial-gradient(70% 40% at 10% 75%,#b79cf080,transparent),#fbf3ec!important;background-attachment:fixed!important}
+html:not(.dark) :is(header,nav,footer,dialog,.sheet,.fold){background:var(--frost)!important;color:var(--ink);backdrop-filter:blur(26px) saturate(1.8);-webkit-backdrop-filter:blur(26px) saturate(1.8);box-shadow:var(--lift)}
+html:not(.dark) :is(button,.btn,input:not([type=range],[type=checkbox],[type=radio]),textarea,select,.tile){background:var(--soft)!important;color:var(--ink)!important;border:1px solid var(--edge)!important;backdrop-filter:blur(16px) saturate(1.8);-webkit-backdrop-filter:blur(16px) saturate(1.8);box-shadow:var(--lift)}
+html:not(.dark) :is(.k,.btn.k,[aria-pressed=true]){background:var(--tint)!important;color:#fff!important}
+body a.tile figure button{background:#ffffff40!important;backdrop-filter:blur(3px) saturate(2) brightness(1.15);-webkit-backdrop-filter:blur(3px) saturate(2) brightness(1.15)}
+
+/* Services: full-photo booking card */
+body a.tile.svc{grid-column:1/-1;position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:270px;padding:10px;border-radius:28px;overflow:hidden;isolation:isolate}
+body a.tile.svc figure{position:absolute;inset:0;margin:0;z-index:-1;height:100%}
+body a.tile.svc figure img{width:100%;height:100%;object-fit:cover}
+body a.tile.svc>:not(figure){background:#1c120c80;color:#fff!important;margin:0;padding:2px 14px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+body a.tile.svc>b{border-radius:20px 20px 0 0;padding-top:12px;font-size:17px}
+body a.tile.svc>.book{border-radius:0 0 20px 20px;padding:8px 14px 12px;display:flex;justify-content:space-between;align-items:center}
+body a.tile.svc>.book b{background:var(--tint);padding:6px 16px;border-radius:99px}
+
+/* Resources: book with a spine */
+body a.tile.res{grid-column:1/-1;display:grid;grid-template-columns:104px 1fr;column-gap:14px;align-content:start;padding:12px 12px 12px 20px;border-radius:6px 22px 22px 6px;background:linear-gradient(90deg,#1f7a6d 0 9px,#ffffffb3 9px)!important}
+body a.tile.res figure{grid-row:1/span 6;margin:0;aspect-ratio:3/4;border-radius:4px 10px 10px 4px;overflow:hidden;position:relative;box-shadow:4px 4px 0 #1f7a6d33}
+body a.tile.res figure img{width:100%;height:100%;object-fit:cover}
+body a.tile.res figure button{width:32px!important;height:32px!important;min-height:32px;right:4px}
+body a.tile.res>:not(figure){grid-column:2;margin:0 0 4px}
+body a.tile.res>b{font-size:16px}
+
+/* Upload form */
+.fold{border-radius:22px;padding:0 16px;margin:12px 0}
+.fold>summary{font-weight:800;font-size:16px;padding:16px 0;cursor:pointer}
+.fold[open]{padding-bottom:16px}
+.fold select{width:100%;height:46px;border-radius:14px;padding:0 12px;margin:6px 0 12px;font:inherit}
+.tags-in{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+.tags-in input{flex:1 1 100%}
+.tags-in button{width:auto;min-height:34px;padding:4px 12px;border-radius:99px;margin:0}
