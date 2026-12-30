@@ -1,0 +1,299 @@
+html.dark{color-scheme:dark;background:#0f0f12}
+html.dark body{color:#111}
+html.dark #app{background-color:#0f0f12}
+html.dark header{color:#111}
+html.dark button,html.dark .btn,html.dark input,html.dark textarea{background-color:#19191c;color:#f4f4f7}
+html.dark .k{background-color:#f4f4f7;color:#0f0f12}
+html.dark .y{color:#111}
+html.dark button.home22{background-color:#0f0f12}
+html.dark .home22 em{background-color:#f4f4f7;color:#0f0f12}
+html.dark .home22 small,html.dark .facts{color:#89898c}
+html.dark .tags i{background-color:#1a1a1d}
+html.dark .total{border-top-color:#2d2d30}
+html.dark .home22.mate{background-color:#ebebee;color:#0f0f12}
+html.dark .face i{color:#111}
+html.dark .mate .tags i{background-color:#d2d2d5}
+html.dark .fee{border-bottom-color:#2d2d30}
+html.dark .way{background-color:#ebebee;color:#0f0f12}
+html.dark .way small{color:#4c4c4f}
+html.dark .way:last-child{color:#111}
+html.dark .way:last-child small{color:#c6c6c9}
+html.dark .drop{border-color:#4c4c4f}
+html.dark .pick22 button.on{background-color:#f4f4f7;color:#0f0f12}
+html.dark .calc{background-color:#18181b}
+html.dark .calc input{background-color:#0f0f12}
+html.dark a.home22{background-color:#0f0f12;color:#f4f4f7}
+html.dark a.home22.mate{background-color:#ebebee;color:#0f0f12}
+html.dark .mate .total{border-color:#c6c6c9}
+html.dark .ring{color:#f4f4f7}
+html.dark .hp main{background-color:#18181b}
+html.dark .fab{background-color:#0f0f12!important;color:#f4f4f7!important}
+html.dark .count{background-color:#f4f4f7bb;color:#0f0f12}
+html.dark .pad{background-color:#18181b}
+html.dark .price22 small{color:#89898c}
+html.dark .chip{background-color:#f4f4f7;color:#0f0f12}
+html.dark .chip.go{background-color:#202023}
+html.dark .facts4 div{background-color:#0f0f12}
+html.dark .owner{background-color:#f4f4f7;color:#0f0f12}
+html.dark .owner i{color:#111}
+html.dark .owner small{color:#4c4c4f}
+html.dark .box{background-color:#0f0f12}
+html.dark .amen .no{color:#5b5b5e}
+html.dark .stack u{color:#111}
+html.dark .safe{background-color:#212124}
+html.dark .vs td,html.dark .vs th{border-bottom-color:#1e1e21}
+html.dark .meta22{color:#7a7a7d}
+html.dark .home22 button.heart{background-color:#0f0f12!important;color:#f4f4f7!important}
+html.dark body .pc .ph :is(button.heart,button.chat){color:#ebebee!important}
+html.dark input[type=range]::-webkit-slider-thumb{background-color:#0f0f12}
+html.dark input[type=range]::-moz-range-track{background-color:#262629}
+html.dark input[type=range]::-moz-range-progress{background-color:#f4f4f7}
+html.dark input[type=range]::-moz-range-thumb{background-color:#0f0f12}
+html.dark .chk{border-bottom-color:#1e1e21}
+html.dark .chk input[type=checkbox]{background-color:#262629!important}
+html.dark .chk input[type=checkbox]::after{background-color:#0f0f12}
+html.dark .chk input:checked{color:#111}
+html.dark .hp input[type=date]{background-color:#18181b}
+html.dark .load22{background-color:#0f0f12cc}
+html.dark .load22 i{border-color:#2d2d30;border-top-color:#f4f4f7}
+html.dark .wipe{background-color:#f4f4f7}
+html.dark body.post main{background-color:#161619}
+html.dark .post details{background-color:#0f0f12}
+html.dark .post input:not([type=file]),html.dark .post textarea,html.dark .post .pick,html.dark .post fieldset .row18{background-color:#19191c!important}
+html.dark .post input:focus,html.dark .post textarea:focus{background-color:#0f0f12!important;border-color:#f4f4f7!important}
+html.dark .post fieldset button[aria-pressed=true]:not(.row18){background-color:#f4f4f7;color:#0f0f12}
+html.dark .post input[type=file]{border-color:#4c4c4f}
+html.dark ::file-selector-button{background-color:#f4f4f7;color:#0f0f12}
+html.dark .post #ph .add{background-color:#f4f4f7;color:#0f0f12}
+html.dark .steps i{background-color:#2d2d30}
+html.dark .steps i.on{background-color:#f4f4f7}
+html.dark .bar22{background-color:#0f0f12f2}
+html.dark .card{border-color:#202023}
+html.dark .card i{color:#111}
+html.dark .card label small{background-color:#f4f4f7;color:#0f0f12;border-color:#0f0f12}
+html.dark .card p{color:#99999c}
+html.dark .card>a{background-color:#f4f4f7;color:#0f0f12}
+html.dark .menu{border-color:#202023}
+html.dark .menu a+a{border-top-color:#1c1c1f}
+html.dark .menu span{color:#6b6b6e}
+html.dark .pickrow{border-color:#242427}
+html.dark .pickrow small{color:#99999c}
+html.dark .check{border-bottom-color:#1c1c1f}
+html.dark #app #reach .sel{background-color:#f4f4f7;color:#0f0f12}
+html.dark .float{background-color:#0f0f12f2}
+html.dark .row2{border-top-color:#1e1e21}
+html.dark .row2 small{color:#99999c}
+html.dark .pay>small{color:#99999c}
+html.dark .state p{color:#99999c}
+html.dark .spin{border-color:#1e1e21;border-top-color:#f4f4f7}
+html.dark .ok,html.dark .done i{color:#fff}
+html.dark button.row18,html.dark a.row18{border-bottom-color:#1e1e21!important}
+html.dark .x19{color:#5b5b5e}
+html.dark .tiles i{background-color:#d2d2d5}
+html.dark .pro p{color:#5b5b5e}
+html.dark .pro .cta{background-color:#c6c6c9}
+html.dark .pro .cta.gold{color:#111}
+html.dark .tab19{background-color:#b7b7ba}
+html.dark .wk{color:#6b6b6e!important}
+html.dark .hint{background-color:#f4f4f7;color:#0f0f12}
+html.dark .toast{background-color:#e5e5e8dd;color:#0f0f12}
+html.dark .pop::backdrop{background-color:#f4f4f7aa}
+html.dark .pop i{background-color:#0f0f12;color:#f4f4f7}
+html.dark .pop .item i{color:#111}
+html.dark #app~dialog.pop>button,html.dark dialog.pop>button{background-color:#0f0f12}
+html.dark .post section{border-color:#242427}
+html.dark .post small{color:#99999c}
+html.dark #app fieldset button[aria-pressed=true]{background-color:#f4f4f7;color:#0f0f12}
+html.dark #app #ph .add{border-color:#7a7a7d}
+html.dark #app #ph button{background-color:#0f0f12dd}
+html.dark #pv figure{background-color:#1b1b1e}
+html.dark #app #th button{border-color:#0f0f12}
+html.dark .meta span{background-color:#19191c}
+html.dark .amt em{color:#111}
+html.dark .facts div{background-color:#202023}
+html.dark #app .list button.sel{background-color:#0f0f12}
+html.dark dialog.viewer{background-color:#f4f4f7}
+html.dark .pass .ava{color:#111}
+html.dark .pass>a{background-color:#0f0f12;color:#f4f4f7}
+html.dark .me .stats>div{border-color:#242427}
+html.dark .shortcuts a{background-color:#28282b}
+html.dark .seg{background-color:#19191c}
+html.dark #app .seg button.sel{background-color:#f4f4f7;color:#0f0f12}
+html.dark #app .filters button.sel{background-color:#0f0f12}
+html.dark article{border-color:#242427}
+html.dark article footer>span{color:#99999c}
+html.dark #app article footer :is(button,a){background-color:#19191c}
+html.dark .empty a{background-color:#f4f4f7;color:#0f0f12}
+html.dark details{border-color:#1e1e21}
+html.dark .row18 small{color:#99999c}
+html.dark .load{border-color:#1e1e21;border-top-color:#f4f4f7}
+html.dark .sheetbox{color:#111}
+html.dark .slides a{background-color:#f4f4f7;color:#0f0f12}
+html.dark button.on{background-color:#f4f4f7;color:#0f0f12}
+html.dark .grid img{background-color:#1e1e21}
+html.dark .row{border-bottom-color:#1e1e21}
+html.dark nav{background-color:#0f0f12}
+html.dark nav a.on{color:#111}
+html.dark dialog::backdrop{background-color:#f4f4f777}
+html.dark nav{background-color:#f4f4f7;color:#0f0f12}
+html.dark nav a.on{color:#111}
+html.dark .top{color:#111}
+html.dark .round{background-color:#f4f4f7;color:#0f0f12}
+html.dark .find{background-color:#0f0f12}
+html.dark .deck small{color:#111}
+html.dark .tile span{background-color:#0f0f12}
+html.dark .tile .heart{background-color:#f4f4f7aa;color:#0f0f12}
+html.dark .info{background-color:#0f0f12}
+html.dark .price{color:#111}
+html.dark .dock{background-color:#0f0f12}
+html.dark input:focus,html.dark textarea:focus{background-color:#0f0f12;border-color:#f4f4f7}
+html.dark dialog::backdrop{background-color:#f4f4f788}
+html.dark .grab:after{background-color:#3d3d40}
+html.dark .act{background-color:#19191c}
+html.dark .act:first-of-type{color:#111}
+html.dark .act i{background-color:#f4f4f7}
+html.dark nav a[href="post.html"]{color:#111}
+html.dark .o{background-color:#0f0f12;border-bottom-color:#1e1e21}
+html.dark .o.on{color:#111}
+html.dark .drop{background-color:#262629;border-color:#f4f4f7}
+html.dark .live{background-color:#f4f4f7;color:#0f0f12}
+html.dark .live i{color:#111}
+html.dark .pass{background-color:#f4f4f7;color:#0f0f12}
+html.dark .pass:after{color:#111}
+html.dark header input{background-color:#0f0f12}
+html.dark .bar{color:#111}
+html.dark .bar .pick{background-color:#0f0f12}
+html.dark .find{background-color:#19191c;color:#a8a8ab}
+html.dark .cats button{color:#f4f4f7}
+html.dark .cats i{background-color:#28282b}
+html.dark .cats .on i{background-color:#f4f4f7}
+html.dark .tile small{color:#99999c}
+html.dark .item{border-bottom-color:#1c1c1f}
+html.dark .item small{color:#99999c}
+html.dark .ava{background-color:#0f0f12;color:#f4f4f7}
+html.dark .stats a{background-color:#28282b}
+html.dark .row i{background-color:#19191c}
+html.dark nav{background-color:#0f0f12;color:#89898c}
+html.dark nav a.on{color:#f4f4f7}
+html.dark nav a[href="post.html"]{color:#111;border-color:#0f0f12}
+html.dark body{background-color:#232326}
+html.dark #app{color:#ebebee}
+html.dark header,html.dark .bar,html.dark .top{background-color:#0f0f12;color:#f4f4f7}
+html.dark .bar{border-bottom-color:#1e1e21}
+html.dark button,html.dark .btn{background-color:#0f0f12}
+html.dark input,html.dark textarea{background-color:#18181b}
+html.dark .round{background-color:#f4f4f7;color:#0f0f12}
+html.dark .bar .pick,html.dark .find{background-color:#131316}
+html.dark .cats button,html.dark .cats button.on{color:#f4f4f7}
+html.dark .cats i{background-color:#0f0f12;border-color:#28282b}
+html.dark .cats .on i{background-color:#f4f4f7;color:#0f0f12;border-color:#f4f4f7}
+html.dark .tile figure{background-color:#1b1b1e}
+html.dark .tile small i{background-color:#f4f4f7;color:#0f0f12}
+html.dark .tile em{background-color:#f4f4f7;color:#0f0f12}
+html.dark .tile .heart{background-color:#0f0f12e6;color:#f4f4f7}
+html.dark .wide a{background-color:#1c1c21;color:#fff}
+html.dark .wide em{border-color:#fff8;color:#fff}
+html.dark .wide u{background-color:#fff;color:#0f0f12}
+html.dark .deck small{background-color:#0f0f12}
+html.dark .stats a{background-color:#0f0f12;border-color:#242427}
+html.dark .ava{background-color:#0f0f12}
+html.dark .pass:after{background-color:#0f0f1212}
+html.dark .row i{background-color:#f4f4f7;color:#0f0f12}
+html.dark .price{background-color:#f4f4f7;color:#0f0f12}
+html.dark .dock{border-top-color:#1e1e21}
+html.dark .dock .round{background-color:#0f0f12;color:#f4f4f7}
+html.dark .act,html.dark .act:first-of-type{background-color:#0f0f12;border-color:#252528}
+html.dark .drop{background-color:#131316;border-color:#6b6b6e}
+html.dark .pl:before{border-color:#6b6b6e}
+html.dark .pl.on:before{border-color:#0f0f12}
+html.dark .sheetbox{background-color:#f4f4f7;color:#0f0f12}
+html.dark .sheetbox .btn{background-color:#0f0f12;color:#f4f4f7}
+html.dark .load{border-color:#7a7a7d33;border-top-color:#7a7a7d}
+html.dark .who{background-color:#0f0f12;color:#f4f4f7}
+html.dark .pills{background-color:#0f0f12}
+html.dark nav.tab{color:#f4f4f7}
+html.dark nav.tab>*{background-color:#0f0f12}
+html.dark nav.tab>div a,html.dark nav.tab>div a.on{color:#f4f4f7}
+html.dark nav.tab>div a.on{background-color:#f4f4f7;color:#0f0f12}
+html.dark nav.tab a.orb,html.dark nav.tab a[href="post.html"]{background-color:#0f0f12;color:#f4f4f7}
+html.dark nav.tab>*,html.dark nav.tab a.orb,html.dark nav.tab a[href="post.html"]{background-color:#0f0f12d9}
+html.dark nav.tab>div a,html.dark nav.tab>div a.on{color:#a8a8ab}
+html.dark nav.tab>div a.on{background-color:#ebebee;color:#0f0f12}
+html.dark nav.tab a[href="post.html"]{background-color:#ebebee;color:#0f0f12}
+html.dark nav.tab>*,html.dark nav.tab a.orb,html.dark nav.tab>.sbar{border-color:#0f0f12b3}
+html.dark .sbar button{background-color:#f4f4f70f}
+html.dark .finder{background-color:#0f0f12}
+html.dark .tile s,html.dark .info s{color:#7a7a7d}
+html.dark .tile figure u{color:#fff}
+html.dark body :is(button,.btn):not(.o,.heart,.cats button,.sbar button),html.dark body .tile :is(.heart,.chat){color:#ebebee}
+html.dark body .sheetbox .btn+.btn{background-color:#0f0f121f}
+html.dark #app:has(.grid),html.dark .finder,html.dark #app:has(.grid) .pills{background-color:#1a1a1d}
+html.dark .me .who{background-color:#ebebee;color:#0f0f12}
+html.dark .book b{background-color:#ebebee;color:#0f0f12}
+html.dark #app .grid>.tile.svc{background-color:#0f0f12}
+html.dark .orow{border-color:#27272a}
+html.dark .oimg{background-color:#1a1a1d}
+html.dark .pdp #app{background-color:#1a1a1d}
+html.dark #sl img{background-color:#2d2d30}
+html.dark #num{background-color:#f4f4f7aa;color:#0f0f12}
+html.dark #app .glass{color:#ebebee;border-color:#0f0f12b3}
+html.dark .body section{background-color:#0f0f12}
+html.dark .kind{background-color:#ebebee;color:#0f0f12}
+html.dark .seller i{background-color:#ebebee;color:#0f0f12}
+html.dark .chips2 i{border-color:#f4f4f733}
+html.dark .styles small{color:#99999c}
+html.dark #app :is(.chips2,.styles) button.sel{background-color:#0f0f12;color:#ebebee}
+html.dark dt{color:#99999c}
+html.dark .buy{background-color:#0f0f12;border-top-color:#252528}
+html.dark .buy small{color:#99999c}
+html.dark #app .buy button{background-color:#ebebee;color:#0f0f12}
+html.dark .pc{background-color:#0f0f12;color:#e5e5e8;border-color:#242427}
+html.dark .pc .ph{background-color:#1e1e21}
+html.dark .pc .st,html.dark .pc button.heart{background-color:#0f0f12!important}
+html.dark .pc .st::before{color:#111}
+html.dark .pc button.heart{color:#e5e5e8!important}
+html.dark .pc p{color:#98989b}
+html.dark .pc .md i{background-color:#5b5b5e}
+html.dark .pc ul{border-top-color:#1e1e21}
+html.dark .pc .plus{color:#89898c}
+html.dark .pc .ft{background-color:#131316;border-top-color:#242427}
+html.dark .pc .ft .go{border-left-color:#242427}
+html.dark .pc .ft small{color:#909093}
+html.dark .home #app .pills button{background-color:#0f0f12;color:#ebebee;border-color:#2c2c2f}
+html.dark .home #app .pills button.on{background-color:#ebebee;color:#0f0f12;border-color:#ebebee}
+html.dark .home #app .tile figure :is(.heart,.chat)::before{background-color:#0f0f12f2}
+html.dark .home #app .tile small{color:#98989b}
+html.dark .home .hdr .me .who{color:#ebebee;border-color:#0f0f12b3}
+html.dark body{color:#f2f2f4}
+html.dark body:not(.pro),html.dark body:not(.pro) #app{background-color:#0f0f12!important}
+html.dark body:not(.pro) :is(button,.btn):not(.o,.heart,.cats button,.sbar button,.sw,.tour button){background:linear-gradient(180deg,#3b3b42,#29292f 50%,#222227)!important;color:#f5f5f7!important;border:1px solid #ffffff1f!important;box-shadow:inset 0 1px 0 #ffffff24,0 6px 16px #0007!important}
+html.dark body:not(.pro) :is(button.k,button.on,.btn.k,.btn.y,button.y,#go,#call,.buy button,.dock button.k,.empty a,.card a[href="edit.html"]):not(.o,.heart,.sw,.tour button){background:linear-gradient(180deg,#fff,#e6e6ea)!important;color:#0a0a0a!important;border:1px solid #fff!important;box-shadow:0 8px 20px #0008!important}
+html.dark #app .glass,html.dark body .pc .ph :is(button.heart,button.chat),html.dark body .tile :is(.heart,.chat){background:#141417b8!important;color:#fff!important;border:1px solid #ffffff33!important;box-shadow:0 4px 14px #0006!important;backdrop-filter:blur(14px)}
+html.dark body button:is(.way,.pl),html.dark body .pick22 button,html.dark body .list button,html.dark body .menu button,html.dark body .row18{background:#1b1b20!important;color:#f2f2f4!important;border:1px solid #34343b!important;box-shadow:none!important}
+html.dark body button:is(.way,.pl).on,html.dark body .pick22 button.on,html.dark body .list button.on{border:2px solid #fff!important}
+html.dark button.way small,html.dark .list button small,html.dark .pick22 button small{color:#a1a1aa!important}
+html.dark body .menu button:is(.del),html.dark body .block{color:#ff6b61!important}
+html.dark body .danger{background:#d93025!important;color:#fff!important;border:0!important}
+html.dark .home .hdr .me{background:linear-gradient(#0f0f12f2,#0f0f12b3 55%,#0f0f1200)!important}
+html.dark body nav.tab{background:linear-gradient(#0f0f1200,#0f0f12d9 40%,#0f0f12 75%)!important}
+html.dark nav.tab>*,html.dark nav.tab a.orb,html.dark nav.tab>.sbar,html.dark .home .hdr .me .who{background:linear-gradient(180deg,#3b3b42,#29292f 50%,#222227)!important;color:#f5f5f7!important;border:1px solid #ffffff1f!important;box-shadow:inset 0 1px 0 #ffffff24,0 6px 16px #0007!important}
+html.dark nav.tab>div a{color:#c7c7cc!important}
+html.dark nav.tab>div a.on,html.dark nav.tab a[href="post.html"]{background:linear-gradient(180deg,#fff,#e6e6ea)!important;color:#0a0a0a!important;border:1px solid #fff!important;box-shadow:0 8px 20px #0008!important}
+html.dark .chip.go{background:#10331f!important;color:#4ade80!important}
+html.dark .go b,html.dark b.go{color:#4ade80!important}
+html.dark .amen .no{color:#90909a!important;opacity:1!important}
+html.dark img,html.dark figure,html.dark .gal{background-color:#1c1c21}
+html.dark dialog:not(.tour){background:#1b1b20!important;color:#f2f2f4!important;border:1px solid #34343b}
+html.dark .tour .tip{background:#1f1f25;color:#f5f5f7}
+html.dark .tour .tip p{color:#c7c7cc}
+html.dark .tour .bar{background:#3a3a42}
+html.dark .tour .bar i{background:#fff}
+html.dark .tour .next{background:#fff!important;color:#000!important}
+html.dark .tour :is(.skip,.play,.prev){background:#33333b!important;color:#f5f5f7!important}
+html.dark .you{background:#1b1b20!important;color:#f2f2f4!important;border:1px solid #34343b}html.dark .you :is(b,span){color:inherit!important}
+html.dark button.heart.on{color:#fff!important}html.dark button.heart.on svg{fill:#fff!important;stroke:#fff}
+html.dark label.add{background:#1b1b20!important;color:#f2f2f4!important;border-color:#55555e!important}
+html.dark body .row18{padding-left:16px!important;padding-right:16px!important;margin-left:0}
+html.dark body.pro main p{color:#b4b4bb!important}
+html.dark ::file-selector-button{background:#33333b;color:#fff;border:0}
+html.dark #app .hero::before,html.dark #app .hero::after,html.dark .hero::before,html.dark .hero::after{background:#ffffff0d!important}html.dark .seal,html.dark .hero i{border:1px solid #34343b}

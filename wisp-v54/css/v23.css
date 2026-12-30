@@ -1,0 +1,11 @@
+body.pro #app{min-height:0}
+body.pro main{display:flex;flex-direction:column;height:100dvh;box-sizing:border-box;padding:8px 24px calc(18px + env(safe-area-inset-bottom));overflow:hidden auto}
+body.pro main>*{flex:none}
+body.pro main>svg.art{flex:1 1 0;min-height:120px;height:0!important;max-height:none;margin:0 -24px 8px}
+body.pro h2{margin:0 0 10px;font-size:clamp(30px,9.5vw,40px)}body.pro .sub{margin:0 0 clamp(10px,2.4dvh,22px);font-size:clamp(15px,4.4vw,18px)}
+body.pro .tab19{margin:0 auto -10px}body.pro .cta{min-height:clamp(52px,8dvh,66px)}body.pro .wk{margin:4px 0 0;min-height:44px}
+nav.tab a.rocket{position:relative;background:linear-gradient(180deg,#56565a,#18181a 48%,#000);box-shadow:inset 0 1.5px 1px #ffffff80,0 10px 24px #0005}
+.rocket img{width:40px;height:40px;rotate:-45deg;filter:grayscale(1) brightness(1.2) contrast(1.05);animation:hover22 2.2s ease-in-out infinite}
+.rocket::after{content:"";position:absolute;bottom:7px;left:50%;translate:-50%;width:8px;height:13px;border-radius:50%;background:radial-gradient(#fff,#fff0 70%);animation:flame .25s ease-in-out infinite alternate}
+@keyframes hover22{50%{transform:translate(2px,-2px)}}@keyframes flame{to{opacity:.35;scale:.7 .6}}
+@media(prefers-reduced-motion:reduce){.rocket img,.rocket::after{animation:none}}

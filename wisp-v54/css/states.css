@@ -1,0 +1,16 @@
+#net{position:fixed;top:env(safe-area-inset-top);left:12px;right:12px;margin:8px auto;max-width:400px;background:#111;color:#fff;border-radius:14px;padding:10px 14px;z-index:99;text-align:center}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:#888;z-index:99}#bar.on{width:80%;transition:width 4s cubic-bezier(.1,.8,.2,1)}
+.skel{background:#8883!important;animation:sk 1s ease-in-out infinite alternate}.skel.row{height:72px;border-radius:18px;margin:10px 0}@keyframes sk{to{opacity:.45}}
+img.broken{background:#8883;min-height:60px}
+#oops{position:fixed;bottom:90px;left:16px;right:16px;max-width:400px;margin:auto;background:#b3261e;color:#fff;border-radius:18px;padding:12px 16px;z-index:99;display:flex;justify-content:space-between;align-items:center}#oops button{width:auto;margin:0;min-height:40px}
+dialog.ask{border:0;border-radius:26px;padding:22px;width:min(340px,calc(100% - 32px));margin:auto}
+.danger{background:#b3261e!important;color:#fff!important}
+.block{color:#b3261e}.soldtag{background:#111;color:#fff;text-align:center;padding:10px;font-weight:800}
+.acct{margin-top:16px}
+#app .acct button{display:flex;justify-content:flex-start;align-items:center;gap:14px;width:100%;min-height:52px;margin:0;padding:0 16px;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;font-weight:600}
+#app .acct button.sw i{margin-left:auto;width:51px;height:31px;border-radius:16px;background:#d1d1d6;position:relative;transition:background .25s;flex:none}
+#app .acct button.sw i::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 2px 6px #0005;transition:translate .25s}
+#app .acct button.sw[aria-checked=true] i{background:#34c759}#app .acct button.sw[aria-checked=true] i::after{translate:20px}
+#app .acct button.del{color:#d93025!important}
+
+#d section .block{display:block;width:auto;min-height:44px;height:auto;margin:8px 0 0;padding:0;border:0!important;background:none!important;box-shadow:none!important;color:#d93025!important;font-weight:600;text-align:left}

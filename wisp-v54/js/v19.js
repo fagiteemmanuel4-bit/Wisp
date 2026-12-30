@@ -1,0 +1,8 @@
+(()=>{const page=location.pathname.split('/').pop(),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* subscription and verification */
+if(page!='subscribe.html')return;document.body.classList.add('pro');const m=$('main'),top='<a class=x19 href=me.html aria-label=Close>×</a>';
+if(get('sub',0))return m.innerHTML=top+'<h2>You are verified</h2><p>Your green check is on and posting is open.</p><a class="cta gold" href=feed.html>Go home</a>';
+const tile=(x,y,r,c,d)=>`<g transform="translate(${x} ${y})"><g class=fl><g transform="scale(1 .82) rotate(${r})"><rect x=-74 y=-56 width=148 height=148 rx=30 fill="#171717"/><rect x=-74 y=-74 width=148 height=148 rx=30 fill="#2a2a2a"/><path transform="scale(3.8) translate(-12 -12)" d="${d}" fill=none stroke="${c}" stroke-width=2.6 stroke-linecap=round stroke-linejoin=round /></g></g></g>`;
+const paywall=()=>{m.innerHTML=top+'<svg class=art viewBox="0 100 736 500" aria-hidden=true>'+tile(648,215,13,'#e0883a','M4 11a8 7 0 0116 0zM4 15h16M5 18h14')+tile(540,440,-22,'#4aa3b8','M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zv14')+tile(428,345,-13,'#d94a55','M13 3L5 14h6l-1 7 9-12h-6z')+tile(190,505,24,'var(--acc)','M5 8h14l-1 13H6zM9 8V6a3 3 0 016 0v2')+'</svg><h2>Sell on campus</h2><p class=sub>Get the post button, a green check<br>and buyers who trust you</p><p class=sub>Student verification first.<br>Then ₦15,000 a year</p><div class=tab19>SAVE ₦3,000</div><button class="cta gold" data-p=Yearly>Verify and Subscribe</button><button class=cta data-p=Monthly>₦1,500/month</button><button class=wk data-p=Weekly>Or ₦500 a week</button>';
+m.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>subscribe(b.dataset.p))};
+paywall()})();

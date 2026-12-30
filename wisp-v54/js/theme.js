@@ -1,0 +1,10 @@
+(()=>{const h=document.documentElement,q=matchMedia('(prefers-color-scheme:dark)');
+window.theme={dark:()=>(localStorage.getItem('theme')||(q.matches?'dark':'light'))=='dark',set:d=>{localStorage.setItem('theme',d?'dark':'light');paint()}};
+const paint=()=>{const d=theme.dark();h.classList.toggle('dark',d);let m=document.querySelector('meta[name=theme-color]');if(!m){m=document.createElement('meta');m.name='theme-color';document.head.append(m)}m.content=d?'#0f0f12':'#ffffff'};paint();addEventListener('pageshow',paint);
+if('serviceWorker'in navigator&&location.protocol!='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});})();
+
+/* guests (no account, or signed out) may only browse and view listings. TODO backend: enforce the same on the server. */
+window.isGuest=()=>!localStorage.getItem('me')||localStorage.getItem('signedOut')=='1';
+(()=>{const page=location.pathname.split('/').pop()||'index.html';
+if(isGuest()&&!/^(index|welcome|browse|listing|home)\.html$/.test(page))location.replace(page=='feed.html'||page=='search.html'?'browse.html':'welcome.html');
+addEventListener('click',e=>{if(e.target.closest('a[href="welcome.html"]')){localStorage.setItem('signedOut','1');fetch('/api/auth/sign-out',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}',keepalive:true}).catch(()=>{})}},true)})();

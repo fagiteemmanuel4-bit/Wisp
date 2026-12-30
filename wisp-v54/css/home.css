@@ -1,0 +1,60 @@
+/* Refinement layer. Scale: 4/8/12/16/20. Radius: 12 small, 16 cards, pill for controls. */
+
+/* Bottom navigation: original design; only a shorter fade so less of the feed is hidden */
+#app nav.tab{padding-top:16px;margin-top:-16px}
+
+/* Header */
+.home .hdr{padding-top:calc(12px + env(safe-area-inset-top))}
+.home .me{padding:0 12px 12px;min-height:56px}
+.home .me h1{font-size:22px;line-height:28px}
+.home .me .who{width:44px;height:44px;font-size:17px;box-shadow:none}
+
+/* Sponsored carousel: one card plus a deliberate 24px peek */
+.home .banner{height:172px;padding:0 12px;gap:12px;scroll-padding:0 12px;margin-bottom:4px}
+.home .banner a{flex:0 0 calc(100% - 24px);border-radius:16px;box-shadow:none;padding:12px 16px 16px}
+.home .banner em{align-self:flex-start;font:600 10px/16px Manrope,sans-serif;padding:0 8px;border-radius:12px;background:#0007;color:#fff}
+.home .banner b{font-size:20px;line-height:24px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.home .banner span{font-weight:600}
+
+/* Categories */
+.home #app .pills{gap:8px;padding:8px 12px;justify-content:flex-start;scrollbar-width:none;scroll-padding:0 12px}
+.home #app .pills button{flex:none;height:40px;min-height:40px;margin:0;padding:0 16px;font-size:14px;border-radius:20px;background:#fff;color:#0a0a0a;border:1px solid #dcdce1;box-shadow:none;backdrop-filter:none}
+.home #app .pills button.on{background:#0a0a0a;border-color:#0a0a0a;color:#fff}
+
+/* Grid */
+.home #app main{padding:4px 12px 24px}
+.home #app .finder{padding-left:12px;padding-right:12px}
+.home #app .grid{margin:0;gap:20px 12px;align-items:start}
+.home #app .grid .wide,.home #app .shelf{margin:0 -12px}
+.home .wide div,.home .shelf .rail{padding:0 12px;scroll-padding:0 12px}
+.home .wide a{border-radius:16px;height:200px;box-shadow:none}
+.home .shelf h2{margin:0 12px 12px;font-size:18px}
+
+/* Product card */
+.home #app .tile figure{border-radius:16px;box-shadow:none}
+.home .tile :is(em,figure u){left:8px;font-size:11px;line-height:16px;padding:2px 8px;border-radius:12px}
+.home #app .tile figure :is(.heart,.chat){width:44px;height:44px;min-height:44px;right:2px;margin:0;padding:0;background:none;border:0;box-shadow:none;backdrop-filter:none;display:grid;place-items:center;isolation:isolate}
+.home #app .tile figure .heart{top:2px}
+.home #app .tile figure .chat{bottom:2px}
+.home #app .tile figure :is(.heart,.chat)::before{content:"";position:absolute;inset:6px;border-radius:50%;background:#fffffff2;z-index:-1}
+.home .tile figure svg{width:18px;height:18px}
+.home #app .tile>b{font-size:14px;line-height:20px;margin-top:8px}
+.home #app .tile>strong{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:6px;font-size:17px;line-height:24px}
+.home #app .tile s{font-size:12px}
+.home #app .tile small{font-size:12px;line-height:18px;gap:4px;color:#63646a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.home .tile .tick{width:14px!important;height:14px!important}
+
+/* Full-bleed adverts running up behind the header */
+.home .hdr{padding:0;position:relative}
+.home .hdr .me{position:absolute;z-index:2;left:0;right:0;top:0;padding:calc(12px + env(safe-area-inset-top)) 16px 36px;pointer-events:none;background:linear-gradient(#f1f1f4f2,#f1f1f4b3 55%,#f1f1f400)}
+.home .hdr .me>*{pointer-events:auto}
+.home .hdr .banner{height:calc(clamp(264px,42vh,320px) + env(safe-area-inset-top));padding:0;margin:0;gap:0;scroll-padding:0;border-radius:0 0 24px 24px}
+.home .hdr .banner a{flex:0 0 100%;border-radius:0;padding:16px 20px 20px}
+.home .hdr .banner em{margin:0 0 8px}
+.home .hdr .banner b{font-size:24px;line-height:28px}
+.home .hdr .banner:empty{height:calc(92px + env(safe-area-inset-top));background:none}
+.home #app .pills{padding-top:12px}
+/* Profile button: same glass as the navigation buttons */
+.home .hdr .me .who{width:48px;height:48px;background:linear-gradient(180deg,#ffffffd9,#ffffff59 48%,#ffffff8c);color:#0a0a0a;border:1px solid #ffffffb3;backdrop-filter:blur(20px) saturate(2);-webkit-backdrop-filter:blur(20px) saturate(2);box-shadow:inset 0 1.5px 1px #fff,inset 0 -6px 12px #ffffff66,0 0 0 1px #0000000f,0 10px 26px #00000024;transition:scale .2s}
+.home .hdr .me .who:active{scale:.9}
+.home .hdr .who svg{width:24px;height:24px;fill:currentColor;stroke:none}

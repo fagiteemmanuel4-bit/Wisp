@@ -1,0 +1,14 @@
+.rocket svg{rotate:-45deg;width:32px;height:32px}
+button.row18,a.row18{background:none!important;box-shadow:none!important;border:0;border-bottom:1px solid #eee;border-radius:0;justify-content:flex-start;padding:14px 2px;width:100%}
+button.row18.on{outline:0;color:#16a34a}
+.cloth{position:fixed;inset:0;width:100%;height:100%;z-index:99;pointer-events:none;filter:drop-shadow(0 8px 14px #0006)}
+.hand{position:fixed;left:0;top:0;width:110px;z-index:100;pointer-events:none}
+html,body{overscroll-behavior-y:contain}
+body.pro,body.pro #app,body.pro main{background:#000;color:#fff}body.pro header{display:none}body.pro main{text-align:center;padding:16px 24px 32px;min-height:100dvh}
+.x19{display:block;text-align:left;font-size:30px;color:#aaa}
+.tiles{position:relative;height:220px}.tiles i{position:absolute;width:84px;height:84px;border-radius:20px;background:#262626;box-shadow:0 9px 0 #151515;display:grid;place-items:center;font-size:40px;font-style:normal;rotate:var(--r);animation:bob 4s ease-in-out infinite alternate}
+@keyframes bob{to{translate:0 -12px}}
+.pro h2{font-size:36px;margin:12px 0;color:#fff}.pro p{color:#aaa}.pro label{display:block;text-align:left;margin-top:12px}
+.pro .cta{display:block;margin-top:14px;min-height:62px;border-radius:40px;background:#333;color:#fff;box-shadow:none;font-weight:800}.pro .cta.gold{background:var(--acc);color:#222}
+.pro .fine{font-size:12px;margin-top:24px}
+@media(prefers-reduced-motion:reduce){.tiles i{animation:none}}

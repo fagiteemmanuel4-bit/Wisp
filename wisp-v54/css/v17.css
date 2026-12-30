@@ -1,0 +1,23 @@
+.flow main,.me main{padding:16px 20px 32px}
+.card{text-align:center;border:1px solid #ececec;border-radius:24px;padding:calc(28px + env(safe-area-inset-top)) 16px 20px}
+.card label{display:inline-block;position:relative;cursor:pointer}.card i{display:grid;place-items:center;width:96px;height:96px;border-radius:50%;background:var(--acc) center/cover;font:800 36px Manrope,sans-serif}
+.card label small{position:absolute;right:0;bottom:0;width:30px;height:30px;border-radius:50%;background:#000;color:#fff;border:3px solid #fff;display:grid;place-items:center}
+.card h1{font-size:22px;margin-top:10px}.card p{color:#666}.card>a{display:inline-block;margin-top:12px;background:#000;color:#fff;border-radius:20px;padding:8px 20px;font-weight:600}
+.menu{border:1px solid #ececec;border-radius:20px;margin-top:14px;padding:0 16px}.menu a{display:flex;align-items:center;gap:14px;min-height:56px;font-weight:600}.menu a+a{border-top:1px solid #f0f0f0}.menu span{margin-left:auto;color:#999}
+.pickrow,.check{display:flex;align-items:center;gap:12px;cursor:pointer}
+.pickrow{border:1px solid #e8e8e8;border-radius:18px;padding:10px;margin-bottom:10px}.pickrow img{width:72px;height:72px;border-radius:12px;object-fit:cover}.pickrow span{flex:1;min-width:0}.pickrow :is(b,small,em){display:block}.pickrow small{color:#666;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pickrow em{font-style:normal;font-weight:800}
+.pickrow:has(:checked){box-shadow:inset 0 0 0 2px #000}.pickrow:has(:disabled){opacity:.5}
+#app :is(.pickrow,.check) input{width:22px;height:22px;min-height:0;margin:0;padding:0;accent-color:#000;flex:none}
+.check{justify-content:space-between;min-height:48px;border-bottom:1px solid #f0f0f0}
+#app #every{width:auto;min-height:36px;margin:0 0 4px;padding:0 14px}
+#reach{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}#app #reach button{margin:0;padding:0}#app #reach .sel{background:#000;color:#fff}
+.float{position:sticky;bottom:0;z-index:5;padding:12px 20px calc(16px + env(safe-area-inset-bottom));background:#fffffff2}.float button{margin:0;box-shadow:0 8px 20px #0003}.float[hidden]{display:none}
+.row2{display:flex;align-items:center;gap:14px;border-top:1px solid #eee}.row2 div{flex:1}.row2 b{display:block;font-size:22px}.row2 small{color:#666}#app .row2 button{width:auto;padding:0 28px}
+dialog.pay,dialog.pay[open]{margin:auto;width:calc(100% - 32px);max-width:360px;border-radius:24px;padding:20px;animation:in .2s}
+.pay h2{margin:0 0 8px;font-size:26px}.pay label{display:block;font-weight:600;font-size:13px;margin-top:8px}.pay input{margin-top:4px;border-radius:14px}.pay>div:not(.state){display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pay p{color:#b42318;min-height:21px}.pay>small{display:block;color:#666;text-align:center;margin-top:8px}.pay>small:first-of-type{text-align:left;margin:0}
+.pay .x{float:right;width:36px;min-height:36px;margin:0;padding:0}
+.state{text-align:center;padding:24px 0}.state h2{margin-top:14px}.state p{color:#666}
+.spin{display:block;width:52px;height:52px;margin:auto;border:4px solid #eee;border-top-color:#000;border-radius:50%;animation:spin .8s linear infinite}@keyframes spin{to{rotate:360deg}}
+.ok,.done i{display:grid;place-items:center;width:64px;height:64px;margin:auto;border-radius:50%;background:#067647;color:#fff;font:800 30px Manrope,sans-serif;font-style:normal}
+.done{text-align:center;padding-top:22vh}.done i{width:96px;height:96px;font-size:46px}.done h1{margin:20px 0 8px}

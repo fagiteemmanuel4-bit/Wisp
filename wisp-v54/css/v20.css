@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap');
+body.pro main{font-family:Manrope,sans-serif;padding:8px 24px 32px}.pro .x19{position:absolute;left:18px;top:10px;z-index:2;opacity:.5}
+.art{width:calc(100% + 48px);margin:0 -24px}.art .fl{animation:bob 3.5s ease-in-out infinite alternate}.art>g:nth-child(even) .fl{animation-delay:-2s}
+body.pro h2{font:800 clamp(32px,9.5vw,40px) Manrope,sans-serif;margin:0 0 10px}
+body.pro .sub{font-size:18px;line-height:1.25;color:#b5b5b5;margin:0 0 30px}
+.tab19{width:170px;height:24px;margin:0 auto -14px;font:800 13px/24px Manrope,sans-serif;color:var(--on);background:var(--acc);clip-path:path('M0 24C30 24 30 0 58 0H112C140 0 140 24 170 24Z')}
+body.pro .cta{font:700 17px Manrope,sans-serif;width:100%;min-height:66px;margin:14px 0 0;background:#333!important;box-shadow:none!important}
+body.pro .cta.gold{background:var(--acc)!important;color:#222}
+.wk{background:none!important;box-shadow:none!important;color:#999;margin-top:6px}
+body.pro .fine{text-align:justify;font-size:13px;color:#ccc}
+.silk{position:fixed;left:0;top:0;width:100%;height:100%;z-index:99;pointer-events:none}
+.hint{position:fixed;left:50%;top:14px;translate:-50%;z-index:101;background:#000;color:#fff;border-radius:20px;padding:6px 16px;font-weight:800;pointer-events:none}
+body.pro svg.art{width:calc(100% + 48px)!important;height:auto!important;max-width:none;stroke:none;display:block}body.pro .cta:not(.gold){color:#fff!important}body.pro .wk{color:#aaa!important}
+.isle{position:fixed;left:50%;translate:-50%;top:calc(10px + env(safe-area-inset-top));height:44px;max-width:90vw;z-index:101;background:#0a0a0a;color:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:800;box-shadow:0 10px 24px #0005;pointer-events:none;overflow:hidden;white-space:nowrap}
+.isle i{width:22px;height:22px;flex:none;border-radius:50%;background:conic-gradient(#fff var(--p),#fff3 0);mask:radial-gradient(farthest-side,#0000 calc(100% - 3px),#000 0)}
+.isle.ready i{background:#fff}.isle.spin i{--p:100deg;animation:turn .7s linear infinite}@keyframes turn{to{rotate:360deg}}

@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/api/auth/:path*","destination":"https://ep-royal-unit-bhoxzlbk.neonauth.c-10.eu-central-1.aws.neon.tech/campus_cart/auth/:path*"}]}
