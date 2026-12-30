@@ -5,7 +5,7 @@ export default async function handler(req,res){
   const sql=db();
   if(req.method=='GET'){
     const rows=await sql`select l.num,l.details,l.image_urls[1] as img,u.full_name,l.seller_id from listings l
-      join users u on u.id=l.seller_id where l.status='active' and not u.banned order by l.created_at desc limit 20`;
+      join users u on u.id=l.seller_id where l.status='active' and not u.banned order by l.created_at desc,l.num desc limit 400`;
     return res.json(rows.map(r=>({...r.details,id:Number(r.num),sid:r.seller_id,by:r.full_name,img:r.img||'img/campus.jpeg'})));
   }
   if(req.method!='POST')return res.status(405).end();
