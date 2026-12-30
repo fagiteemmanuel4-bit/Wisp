@@ -1,0 +1,24 @@
+(()=>{const m=document.querySelector('#m');if(!m)return;
+const el=(t,p={})=>Object.assign(document.createElement(t),p),ping=n=>n.dispatchEvent(new Event('input',{bubbles:true}));
+m.querySelectorAll('fieldset[data-t=one]').forEach(f=>{const b=[...f.querySelectorAll('button')],s=el('select'),name=f.querySelector('legend').textContent,w=el('label',{textContent:name});
+s.add(new Option('Choose…',''));b.forEach((x,i)=>s.add(new Option(x.textContent,i,false,x.getAttribute('aria-pressed')=='true')));
+s.onchange=()=>{b.forEach((x,i)=>x.setAttribute('aria-pressed',s.value!==''&&i==s.value));ping(f)};
+w.append(s);f.before(w);f.hidden=true});
+const ideas={colors:['Black','White','Blue','Red','Green','Brown','Pink','Grey'],Contains:['Nuts','Egg','Dairy','Fish','Gluten','Pepper']};
+Object.entries(ideas).forEach(([k,list])=>{const src=m.querySelector(`input[data-k="${k}"]`);if(!src)return;
+const box=el('div',{className:'tags-in'}),inp=el('input',{placeholder:'Type, then tap or press comma'});inp.setAttribute('aria-label',src.parentElement.textContent);let tags=[];
+const draw=()=>{const q=inp.value.trim();box.replaceChildren(...tags.map(t=>el('button',{type:'button',textContent:t+' ✕',onclick:()=>{tags=tags.filter(x=>x!=t);save()}})),inp,
+...(q?[...new Set([...list.filter(x=>x.toLowerCase().startsWith(q.toLowerCase())),q])]:[]).filter(x=>!tags.includes(x)).map(x=>el('button',{type:'button',textContent:'+ '+x,onclick:()=>add(x)})));inp.focus({preventScroll:true})};
+const save=()=>{src.value=tags.join(', ');ping(src);draw()};
+const add=t=>{t=t.trim();if(t&&!tags.includes(t))tags.push(t);inp.value='';save()};
+inp.oninput=()=>{const v=inp.value;if(v.includes(',')){v.split(',').slice(0,-1).forEach(add);inp.value=v.split(',').pop()}draw()};
+inp.onkeydown=e=>{if(e.key=='Enter'){e.preventDefault();add(inp.value)}};
+inp.onblur=e=>{if(!box.contains(e.relatedTarget)&&inp.value.trim()){tags.push(inp.value.trim());inp.value='';src.value=tags.join(', ');ping(src)}};
+src.hidden=true;src.parentElement.after(box);box.append(inp)});
+m.querySelectorAll('fieldset[data-t=many]').forEach(f=>{const d=el('details',{className:'fold'}),s=el('summary',{textContent:f.querySelector('legend').textContent});
+f.before(d);d.append(s,f);f.querySelector('legend').hidden=true;const name=s.textContent;
+f.addEventListener('click',()=>setTimeout(()=>{const on=[...f.querySelectorAll('[aria-pressed=true]')].map(b=>b.textContent);s.textContent=on.length?name+': '+on.join(', '):name}))});
+[...m.querySelectorAll(':scope>section')].forEach(sec=>{const h=sec.querySelector('h2');if(!h||/Photos|Basics|Preview/.test(h.textContent))return;
+const d=el('details',{className:'fold',open:/contact/.test(h.textContent)});d.append(el('summary',{textContent:h.textContent}));h.remove();d.append(...sec.childNodes);sec.replaceWith(d)});
+new MutationObserver(r=>r.forEach(({target:t})=>{if(t.classList.contains('bad'))for(let d=t.closest('details');d;d=d.parentElement.closest('details'))d.open=true})).observe(m,{subtree:true,attributeFilter:['class']});
+})();
