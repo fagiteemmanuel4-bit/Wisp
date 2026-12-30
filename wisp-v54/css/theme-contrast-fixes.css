@@ -32,3 +32,37 @@ html.dark :is(.empty,.hint) a { color:#0f0f12!important; background:#f4f4f7!impo
 .home .hdr .banner a { display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:5px; }
 .home .hdr .banner a em { margin-bottom:auto; }
 .home .hdr .banner a b { max-width:92%; }
+
+/* Light mode: base.css makes body text white (--on), so anything outside #app was white on white. */
+html:not(.dark) body:not(.pro) { color:#0a0a0a; }
+
+/* Light mode: --acc is black here, so these had dark text on black. */
+html:not(.dark) :is(.facts div,.facts small,.facts b,.amt em,.shortcuts a,.safe,.card i,.pop .item i) { color:#fff; }
+html:not(.dark) .win .k { background:#fff;color:#000; }
+html:not(.dark) a.way:last-child small { color:#d4d4d8; }
+
+/* Light mode: button versions of dark cards are drawn white. */
+html:not(.dark) button.way small { color:#55555c; }
+html:not(.dark) button.home22.mate .total { color:inherit; }
+html:not(.dark) button.home22.mate .tags i { background:#ececef; }
+
+/* Dark mode: light text on light, or dark text on dark. */
+html.dark .hint { color:#0f0f12; }
+html.dark .pass { background:#f4f4f7;color:#0f0f12; }
+html.dark .o.on { background:#f4f4f7;color:#0f0f12; }
+html.dark :is(a,span,label).k:not(.btn) { background:#f4f4f7;color:#0f0f12; }
+html.dark .act:first-of-type { color:#f4f4f7; }
+html.dark .slides a { background-color:#1b1b20;color:#fff; }
+html.dark a.way:last-child small { color:#333; }
+html.dark a.home22.mate .total { color:#0f0f12; }
+html.dark .ring { background:radial-gradient(#1b1b20 55%,#0000 57%),conic-gradient(#16a34a calc(var(--m)*1%),#3a3a42 0); }
+html.dark .x19 { color:#aaa; }
+
+/* The gold button on the Pro page was dark on black. */
+body.pro .cta.gold { background:#fff!important;color:#111!important; }
+
+/* Dark mode: make selected choices and sliders visible again. */
+html.dark body #app :is(.seg,.filters,.chips2,.styles,fieldset,#reach) button:is(.sel,[aria-pressed=true]) { background:#f4f4f7!important;color:#0a0a0a!important; }
+html.dark .styles button.sel small { color:#444!important; }
+html.dark .pickrow:has(:checked) { box-shadow:inset 0 0 0 2px #fff; }
+html.dark input[type=range]::-webkit-slider-runnable-track { background:linear-gradient(90deg,#f4f4f7 var(--f,0%),#3a3a42 var(--f,0%)); }
